@@ -1,0 +1,68 @@
+# Downloads Organizer — User-Defined Topics
+# ==========================================
+# Copy this file to ~/.config/downloads-organizer/topics.toml and edit it.
+# The organizer reloads it on every file event — no restart needed.
+#
+# Format:
+#   [topics]
+#   "Folder-Name" = ["keyword1", "keyword2", ...]
+#
+# How keywords are matched:
+#   - Matched against the lowercased filename stem (no extension).
+#   - Hyphens, underscores, and spaces are treated as equivalent separators,
+#     so "tax-return", "tax_return", and "tax return" all match the same files.
+#   - Pure alphabetic keywords require a word boundary, so "crop" will NOT
+#     match "screenshot" but WILL match "crop-disease" and "cropped-field".
+#
+# Topics are checked in the order listed here. The first match wins.
+# If no topic matches, the file falls through to built-in format categories:
+#
+#   Documents  · Images  · Videos  · Audio  · Archives  · Installers
+#   Ebooks  · Spreadsheets  · Presentations  · Development  · Config-and-Data
+#   Miscellaneous  (unknown/no extension)
+#
+# The content classifier (pdftotext / strings) runs only on files that would
+# land in Documents/ and only when topics are defined here. It can promote a
+# file to a topic folder, but never strands it — Documents/ is always the floor.
+#
+# To retire a topic, delete or comment out its entry. Future files won't be
+# touched; already-moved files stay where they are.
+
+[topics]
+
+# ── Example topics — replace with your own ───────────────────────────────────
+
+# "Finance" = [
+#     "invoice",
+#     "receipt",
+#     "tax-return",
+#     "bank-statement",
+#     "salary-slip",
+#     "payslip",
+# ]
+
+# "University" = [
+#     "assignment",
+#     "thesis",
+#     "lecture-notes",
+#     "semester",
+#     "transcript",
+#     "coursework",
+# ]
+
+# "Photography" = [
+#     "lightroom",
+#     "darktable",
+#     "photo-session",
+#     "raw-edit",
+#     "preset",
+# ]
+
+# "Recruitment" = [
+#     "resume",
+#     "curriculum-vitae",
+#     "cover-letter",
+#     "vacancy",
+#     "job-post",
+#     "application-form",
+# ]

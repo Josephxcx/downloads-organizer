@@ -1,0 +1,13 @@
+[Unit]
+Description=Automated Downloads Folder Organizer
+Documentation=man:inotifywait(1)
+After=default.target
+
+[Service]
+Type=simple
+ExecStart=%h/.config/downloads-organizer/organizer.py
+Restart=on-failure
+RestartSec=5s
+
+[Install]
+WantedBy=default.target

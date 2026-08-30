@@ -1,0 +1,22 @@
+# .gitignore — downloads-organizer
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Personal config — topics.toml is machine/user-specific, never commit it.
+# Use topics.example.toml as the template instead.
+topics.toml
+
+# Editor and OS
+.DS_Store
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# Test artifacts
+/tmp/
